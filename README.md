@@ -1,16 +1,18 @@
-## Hi there 👋
+# Greetings, I'm PeterAHarrison544
 
-<!--
-**PeterAHarrison544/PeterAHarrison544** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · Open to collaborations
 
-Here are some ideas to get you started:
+> Hello there. Data analyst, Dart enjoyer. Enjoys tennis and fermentation. Speaks Russian, French & a bit of Italian. SQL & PostgreSQL tinkerer. 🎨 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `Swift` · `C` · `C++` · `Python & SQL` · `C#`
+
+### Quick intro
+
+- 📍 Based in St. Louis, MO, USA
+- 🎯 Interested in developer tooling and Python
+
+### Off the clock
+
+- ⚡ My editor config is older than some of my repos.
+
+_Always happy to talk shop._
